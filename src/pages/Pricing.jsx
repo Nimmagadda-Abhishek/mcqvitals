@@ -40,7 +40,7 @@ const Pricing = () => {
     {
       id: 'yearly',
       name: 'Yearly Pro',
-      price: 1499,
+      price: 499,
       period: 'per year',
       features: [
         'Access to all intermediate tests',
@@ -48,7 +48,7 @@ const Pricing = () => {
         'Unlimited access to all premium resources',
         'Detailed performance analytics',
         'Priority email support',
-        'Save over 65% compared to monthly'
+        'Save 86% compared to 12 monthly payments'
       ],
       popular: true
     }
