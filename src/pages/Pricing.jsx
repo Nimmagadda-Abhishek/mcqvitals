@@ -151,9 +151,6 @@ const Pricing = () => {
         <p style={{ fontSize: '1.2rem', color: 'var(--on-surface-variant)', maxWidth: '600px', margin: '0 auto' }}>
           Get unlimited access to advanced assessments and premium study materials. Choose the plan that fits your goals.
         </p>
-        <p style={{ fontSize: '1rem', color: 'var(--primary)', maxWidth: '650px', margin: '1.25rem auto 0', fontWeight: 700 }}>
-          Every new account gets one month of Pro free at signup. No payment is required during the trial; choose a paid plan after it ends.
-        </p>
         {user?.subscription?.isTrial && user.subscription.expiryDate && (
           <p style={{ color: 'var(--on-surface-variant)', marginTop: '0.75rem' }}>
             Your free Pro trial {new Date(user.subscription.expiryDate) > new Date() ? 'ends' : 'ended'} on {new Date(user.subscription.expiryDate).toLocaleDateString()}.
